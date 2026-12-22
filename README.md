@@ -12,7 +12,7 @@ The application evaluates candidates based on academic qualifications, technical
 ### 🛠️ Technologies & Concepts
 
 ![Java](https://img.shields.io/badge/Java-Programming-orange?logo=openjdk)
-![JDK](https://img.shields.io/badge/JDK-17%2B-blue)
+![JDK](https://img.shields.io/badge/JDK-25%2B-blue)
 ![Status](https://img.shields.io/badge/POC-01-success)
 
 - Java
