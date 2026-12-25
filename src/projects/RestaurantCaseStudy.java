@@ -52,13 +52,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = nonVegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 1 END -->VEG
+					
 					case 2 -> {
 						item.itemName = "Veg Biryani";
 						item.price = 150;
@@ -66,13 +66,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = nonVegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 2 END -->VEG
+					
 					case 3 -> {
 						item.itemName = "Paneer Butter Masala";
 						item.price = 180;
@@ -80,13 +80,14 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = nonVegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
+							
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 3 END -->VEG
+					
 					case 4 -> {
 						item.itemName = "Veg Noodles";
 						item.price = 130;
@@ -94,13 +95,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = nonVegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 4 END -->VEG
+					
 					case 5 -> {
 						item.itemName = "Gobi Manchurian";
 						item.price = 140;
@@ -108,13 +109,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = nonVegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 5 END -->VEG
+					
 					case 0 -> {
 						break;
 					}
@@ -124,8 +125,8 @@ public class RestaurantCaseStudy {
 					}
 
 					}
-					/// items-switch ended
-					/// 
+					
+					 
 					if (selectedItems.size() != 0) {
 						System.out.println("Do you wanna see the current Selected items and current  bill : ");
 						System.out.print("Type 'Y'  for yes or 'N' for 'No' : ");
@@ -141,7 +142,7 @@ public class RestaurantCaseStudy {
 					}
 				}
 
-				// veg
+				
 			}
 			case 2 -> {
 
@@ -174,13 +175,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = vegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 1 END -->VEG
+				
 					case 2 -> {
 						item.itemName = "Chicken Fried Rice";
 						item.price = 150;
@@ -188,13 +189,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = vegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 2 END -->VEG
+					
 					case 3 -> {
 						item.itemName = "Chicken 65";
 						item.price = 180;
@@ -202,13 +203,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = vegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 3 END -->VEG
+					
 					case 4 -> {
 						item.itemName = "Mutton Biryani";
 						item.price = 130;
@@ -216,13 +217,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = vegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 4 END -->VEG
+					
 					case 5 -> {
 						item.itemName = "Fish Fry";
 						item.price = 140;
@@ -230,13 +231,13 @@ public class RestaurantCaseStudy {
 						item.quantity = sc.nextInt();
 						if (item.quantity >= 1) {
 							selectedItems.add(item);
-							vegBill = vegBill + (item.quantity * item.price);
+							System.err.println("ADDED SUCCESSFULLY...");
 						} else {
 							System.out.println("please enter the valid quantity. ");
 						}
 
 					}
-					/// CASE 5 END -->VEG
+					
 					case 0 -> {
 						break;
 					}
@@ -246,8 +247,8 @@ public class RestaurantCaseStudy {
 					}
 
 					}
-					/// items-switch ended
-					/// 
+					
+					 
 					if (selectedItems.size() != 0) {
 						System.out.println("Do you wanna see the current Selected items and current  bill : ");
 						System.out.print("Type 'Y'  for yes or 'N' for 'No' : ");
@@ -283,7 +284,11 @@ public class RestaurantCaseStudy {
 		} while (true);
 		
 		if (selectedItems.size() != 0) {
-			System.out.println("YOUR FINAL BILL : ");
+			System.out.println("""
+					=========================================================
+					               *** FINAL BILL ***
+					=========================================================
+					""");
 			showItems(selectedItems);
 		}
 
